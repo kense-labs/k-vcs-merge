@@ -1,0 +1,8 @@
+{
+  "scope": "三路文本合并引擎（base/ours/theirs），单方修改自动采纳、双方一致修改无冲突收敛、双方分歧修改报告冲突标记。",
+  "domain": "3 个文本符号值域的 base × ours × theirs 全 27 组三路合并判定。",
+  "mutant": [
+    "    if ours == theirs { return MergeResult { ok: true, rc: 0, conflict: false, merged: ours }; }",
+    "    if false && ours == theirs { return MergeResult { ok: true, rc: 0, conflict: false, merged: ours }; }"
+  ]
+}
