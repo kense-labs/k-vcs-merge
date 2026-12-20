@@ -1,4 +1,4 @@
-namespace core;
+namespace vcs_merge_core;
 
 import std;
 

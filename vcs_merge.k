@@ -1,7 +1,7 @@
 namespace vcs_merge;
 
 import std;
-import .internal.core;
+import .internal.vcs_merge_core;
 
 struct MergeResult {
     ok:       bool = false,
@@ -18,10 +18,10 @@ fn merge_diagnostic(rc: i64) -> const u8[:] {
 
 fn merge_text(base: i64, ours: i64, theirs: i64) -> MergeResult {
     if ours == theirs { return MergeResult { ok: true, rc: 0, conflict: false, merged: ours }; }
-    if core::unchanged_from(ours, base) {
+    if vcs_merge_core::unchanged_from(ours, base) {
         return MergeResult { ok: true, rc: 0, conflict: false, merged: theirs };
     }
-    if core::unchanged_from(theirs, base) {
+    if vcs_merge_core::unchanged_from(theirs, base) {
         return MergeResult { ok: true, rc: 0, conflict: false, merged: ours };
     }
     return MergeResult { ok: false, rc: 1, conflict: true, merged: base };
