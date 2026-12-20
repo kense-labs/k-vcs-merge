@@ -9,5 +9,6 @@ fn main() {
     let c = vcs_merge::merge_text(1, 2, 3);
     assert(!c.ok && c.rc == 1 && c.conflict);
     assert(vcs_merge::merge_diagnostic(c.rc) == "three_way_merge_conflict");
+    assert(vcs_merge::merge_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
