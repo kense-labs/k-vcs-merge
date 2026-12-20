@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `d97a5614d6fc936d50b582fcadaf92d3c463c0f1`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `c4ff02eceae383978aee7226af3f00b541fa77ad`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为三路文本合并引擎（base/ours/theirs），单方修改自动采纳、双方一致修改无冲突收敛、双方分歧修改报告冲突标记。
 - [独立判据及枚举](model.k) 生成 27 个观察值，期望为真的有 21 个，为假的有 6 个。
 - 输入边界为3 个文本符号值域的 base × ours × theirs 全 27 组三路合并判定。

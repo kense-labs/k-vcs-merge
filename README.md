@@ -1,6 +1,6 @@
 # k-vcs-merge
 
-K0929 · 三路合并 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0929 · 三路合并 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 三路文本合并引擎（base/ours/theirs），单方修改自动采纳、双方一致修改无冲突收敛、双方分歧修改报告冲突标记。
 
@@ -11,7 +11,7 @@ K0929 · 三路合并 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vcs_merge;`：
 
 ```sh
-k add kense-labs/k-vcs-merge --version "^0.1.0"
+k add kense-labs/k-vcs-merge --version "^0.1.1"
 k lock
 k audit
 ```
