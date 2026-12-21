@@ -10,13 +10,13 @@ struct MergeResult {
     merged:   i64  = 0,
 }
 
-fn merge_diagnostic(rc: i64) -> const u8[:] {
+inline fn merge_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "three_way_merge_conflict"; }
     return "unknown_error";
 }
 
-fn merge_text(base: i64, ours: i64, theirs: i64) -> MergeResult {
+inline fn merge_text(base: i64, ours: i64, theirs: i64) -> MergeResult {
     if ours == theirs { return MergeResult { ok: true, rc: 0, conflict: false, merged: ours }; }
     if vcs_merge_core::unchanged_from(ours, base) {
         return MergeResult { ok: true, rc: 0, conflict: false, merged: theirs };
